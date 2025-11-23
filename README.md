@@ -5,7 +5,7 @@
 
 **`GitGud`**
 
-An all-rounder on the rise — an IoT and Embedded Systems student wandering through the IT world, from development and design all the way to cybersecurity and networks. Beyond the screen, I'm a Scout leader, always exploring and learning. A cinephile at heart with a strong passion for challenging games — embracing challenges like any true Elden Lord.
+An all-rounder on the rise — an IoT and Embedded Systems student wandering through the IT world, from development and design all the way to cybersecurity and AI. Beyond the screen, I'm a Scout leader, always exploring and learning. A cinephile at heart with a strong passion for challenging games — embracing challenges like any true Elden Lord.
 
 <a href="https://linkedin.com/in/drirarayen" target="_blank">
     <img alt="LinkedIn" title="Connect with me on LinkedIn" 
